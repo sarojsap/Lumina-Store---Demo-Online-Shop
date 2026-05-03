@@ -53,7 +53,7 @@ npm run preview
 
 ## Live demo
 
-Live site: https://luminastoreonline.netlify.app/)
+Live site: https://luminastoreonline.netlify.app/
 
 ## Notes
 
